@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12070b">
+<title>لسارة ❣️</title>
+<meta property="og:title" content="لسارة ❣️">
+<meta property="og:description" content="في حاجة مستنياكي جوه...">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  :root{
+    --bg:#0a0508;
+    --rose:#ff5c7a;
+    --rose2:#ff93a8;
+    --wine:#7a1230;
+    --cream:#f9eef1;
+    --muted:#c6a5b0;
+    --line:rgba(255,140,165,.18);
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);
+    color:var(--cream);
+    font-family:'Tajawal',system-ui,'Segoe UI',Tahoma,sans-serif;
+    font-weight:400;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  body.locked{overflow:hidden;height:100%}
+  img{max-width:100%;display:block}
+  button{font-family:inherit}
+
+  /* ---------- background ---------- */
+  .bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .bg::before{
+    content:"";position:absolute;inset:-20%;
+    background:
+      radial-gradient(58% 42% at 82% 2%, rgba(255,60,100,.22), transparent 62%),
+      radial-gradient(50% 38% at 8% 28%, rgba(122,18,48,.45), transparent 66%),
+      radial-gradient(70% 48% at 50% 102%, rgba(255,80,120,.14), transparent 62%),
+      linear-gradient(180deg,#0b0509 0%,#120810 55%,#0a0508 100%);
+  }
+  .bg::after{
+    content:"";position:absolute;inset:0;opacity:.04;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .hearts{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;opacity:.38}
+  .h{
+    position:absolute;bottom:-8vh;color:var(--rose);
+    opacity:0;animation:rise linear infinite;
+    will-change:transform,opacity;
+  }
+  @keyframes rise{
+    0%{transform:translate3d(0,0,0) rotate(0deg);opacity:0}
+    12%{opacity:.55}
+    80%{opacity:.28}
+    100%{transform:translate3d(var(--dx,0px),-118vh,0) rotate(var(--rot,20deg));opacity:0}
+  }
+
+  main{position:relative;z-index:2}
+  .wrap{width:100%;max-width:920px;margin:0 auto;padding:0 22px}
+
+  /* ---------- gate ---------- */
+  .gate{
+    position:fixed;inset:0;z-index:50;
+    display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(60% 50% at 50% 40%, #1a0a12 0%, #0a0508 70%);
+    transition:opacity .9s ease, visibility .9s;
+    padding:24px;text-align:center;
+  }
+  .gate.open{opacity:0;visibility:hidden}
+  .gate-inner{position:relative;display:flex;flex-direction:column;align-items:center}
+  .halo{
+    position:absolute;top:-30px;width:230px;height:230px;border-radius:50%;
+    background:radial-gradient(circle, rgba(255,60,100,.35) 0%, transparent 65%);
+    filter:blur(6px);animation:breathe 4.5s ease-in-out infinite;
+  }
+  @keyframes breathe{0%,100%{transform:scale(.9);opacity:.65}50%{transform:scale(1.12);opacity:1}}
+  .heart-big{
+    position:relative;font-size:74px;line-height:1;
+    color:var(--rose);
+    filter:drop-shadow(0 0 28px rgba(255,60,100,.75));
+    animation:beat 1.9s ease-in-out infinite;
+  }
+  @keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.13)}28%{transform:scale(1)}42%{transform:scale(1.09)}}
+  .gate-kicker{
+    margin:26px 0 6px;letter-spacing:.2em;font-size:.76rem;font-weight:500;
+    color:var(--rose2);opacity:.85;padding-right:.34em;
+  }
+  .gate-title{
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(1.85rem,7.6vw,2.55rem);margin:0 0 26px;line-height:1.65;
+    background:linear-gradient(180deg,#fff,#ffc9d4 60%,#ff5c7a);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .gate-btn{
+    border:0;cursor:pointer;color:#fff;font-weight:700;font-size:1.02rem;
+    padding:15px 40px;border-radius:999px;
+    background:linear-gradient(135deg,#ff5c7a,#a3163c);
+    box-shadow:0 16px 40px -12px rgba(255,60,100,.85);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .gate-btn:hover{transform:translateY(-2px);box-shadow:0 20px 48px -12px rgba(255,60,100,.95)}
+  .gate-btn:active{transform:scale(.97)}
+  .gate-note{margin:18px 0 0;font-size:.86rem;color:var(--muted)}
+  .gate-text{
+    max-width:26em;margin:0 0 26px;font-family:'Amiri',serif;
+    font-size:clamp(1rem,4.1vw,1.14rem);line-height:2.05;color:#f3dde3;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    min-height:100vh;min-height:100svh;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:90px 22px 70px;position:relative;
+  }
+  .hero.has-photo::before{
+    content:"";position:absolute;inset:0;z-index:0;
+    background:var(--hero-img) center 30%/cover no-repeat;
+    opacity:.52;filter:saturate(.95) blur(.6px);
+    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.7) 52%,rgba(0,0,0,.12) 86%,transparent 100%);
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.7) 52%,rgba(0,0,0,.12) 86%,transparent 100%);
+  }
+  .hero.has-photo::after{
+    content:"";position:absolute;inset:0;z-index:1;
+    background:radial-gradient(60% 48% at 50% 48%, rgba(10,5,8,.75) 0%, rgba(10,5,8,.5) 46%, rgba(10,5,8,.92) 100%);
+  }
+  .hero > *{position:relative;z-index:2}
+  .eyebrow{
+    margin:0;letter-spacing:.26em;font-size:.74rem;color:var(--rose2);
+    opacity:.8;padding-right:.4em;font-weight:500;
+  }
+  .name{
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(2.55rem,12.5vw,4.9rem);line-height:1.6;
+    margin:.06em 0 .1em;
+    background:linear-gradient(180deg,#fff 0%,#ffd0d9 42%,#ff5c7a 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 30px rgba(255,70,110,.35));
+  }
+  .divider{display:flex;align-items:center;gap:12px;color:var(--rose);font-size:.8rem;margin:6px 0 18px}
+  .divider span{display:block;width:58px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,140,165,.65))}
+  .divider span:last-child{background:linear-gradient(270deg,transparent,rgba(255,140,165,.65))}
+  .hero-line{margin:0;font-size:clamp(.95rem,3.6vw,1.1rem);color:#e7cfd6;line-height:1.95;max-width:24em}
+  .hero-note{margin:20px 0 0;font-size:.86rem;color:var(--muted);letter-spacing:.02em}
+  .scroll-hint{
+    position:absolute;bottom:26px;left:50%;transform:translateX(-50%);
+    font-size:.72rem;color:var(--muted);opacity:.7;display:flex;flex-direction:column;align-items:center;gap:8px;
+  }
+  .scroll-hint i{display:block;width:1px;height:34px;background:linear-gradient(180deg,rgba(255,140,165,.7),transparent);animation:drop 2.2s ease-in-out infinite}
+  @keyframes drop{0%{transform:scaleY(.2);opacity:.2}50%{transform:scaleY(1);opacity:1}100%{transform:scaleY(.2);opacity:.2}}
+
+  /* ---------- sections ---------- */
+  section{padding:54px 0}
+  .sec-title{
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(1.35rem,5.4vw,1.8rem);margin:0 0 8px;line-height:1.6;
+    color:#fff;
+  }
+  .sec-title::after{
+    content:"";display:block;width:44px;height:2px;margin-top:14px;border-radius:2px;
+    background:linear-gradient(90deg,var(--rose),transparent);
+  }
+  .sec-sub{margin:0 0 28px;color:var(--muted);font-size:.95rem;line-height:1.8}
+
+  /* ---------- counter ---------- */
+  .clock{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .unit{
+    background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.015));
+    border:1px solid var(--line);border-radius:18px;
+    padding:18px 4px 14px;text-align:center;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
+  }
+  .unit b{
+    display:block;font-size:clamp(1.5rem,6.6vw,2.35rem);font-weight:700;
+    font-variant-numeric:tabular-nums;letter-spacing:.01em;line-height:1.1;
+    background:linear-gradient(180deg,#fff,#ffb3c1);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .unit span{display:block;margin-top:7px;font-size:.72rem;color:var(--muted);letter-spacing:.06em}
+  .since{
+    margin:14px 0 0;font-size:.8rem;color:#b795a0;text-align:center;line-height:1.9;
+  }
+  .until{
+    margin-top:16px;padding:16px 18px;border-radius:16px;
+    border:1px dashed rgba(255,140,165,.3);background:rgba(255,60,100,.05);
+    font-size:.9rem;color:#efd7dd;line-height:1.9;
+  }
+  .until b{color:var(--rose2)}
+
+  /* ---------- gallery ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .tile{
+    position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;
+    background:linear-gradient(160deg,#2a0b16 0%,#5e1029 55%,#9c2b47 100%);
+    border:1px solid rgba(255,255,255,.07);
+    box-shadow:0 18px 40px -22px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.08);
+    display:flex;align-items:center;justify-content:center;
+    transition:transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s ease;
+    background-size:cover;background-position:center;
+  }
+  .tile::after{
+    content:"♥";font-size:2.6rem;color:rgba(255,255,255,.16);
+    text-shadow:0 0 24px rgba(255,120,150,.5);
+  }
+  .tile.has-photo::after{display:none}
+  .tile:nth-child(3n+1){transform:rotate(-1.1deg)}
+  .tile:nth-child(3n+2){transform:rotate(.9deg)}
+  .tile:hover{transform:rotate(0deg) translateY(-4px);box-shadow:0 26px 50px -22px rgba(255,60,100,.5)}
+  .cap{
+    position:absolute;inset:auto 0 0 0;padding:26px 14px 12px;
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.62));
+    font-size:.86rem;color:#fff;text-align:right;
+  }
+
+  /* ---------- letter ---------- */
+  .paper{
+    max-width:780px;margin:0 auto;
+    background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+    border:1px solid var(--line);border-radius:26px;
+    padding:clamp(22px,5.4vw,40px);
+    box-shadow:0 34px 80px -34px rgba(255,60,100,.45), inset 0 1px 0 rgba(255,255,255,.07);
+  }
+  .paper p{
+    font-family:'Amiri',serif;font-size:clamp(1.06rem,4.2vw,1.28rem);
+    line-height:2.15;margin:0 0 1.05em;color:#f8e8ec;
+  }
+  .paper p:first-child::first-letter{color:var(--rose2)}
+  .sign{
+    margin:22px 0 0 !important;color:var(--rose2) !important;
+    font-size:1rem !important;line-height:2 !important;white-space:pre-line;
+    border-top:1px solid rgba(255,140,165,.18);padding-top:16px;
+  }
+
+  /* ---------- reply ---------- */
+  .reply-intro{max-width:36em;margin:0 auto 26px}
+  .reply-intro p{
+    font-family:'Amiri',serif;font-size:clamp(1rem,4.1vw,1.12rem);
+    line-height:2.1;margin:0 0 .9em;color:#f0dde3;
+  }
+  .reply-label{
+    margin:0 0 10px;font-size:.86rem;color:var(--rose2);letter-spacing:.02em;
+  }
+  .reply-card{
+    background:linear-gradient(180deg,rgba(32,13,22,.94),rgba(16,7,12,.96));
+    border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4.6vw,28px);
+  }
+  textarea{
+    width:100%;min-height:132px;resize:vertical;
+    background:rgba(0,0,0,.32);border:1px solid var(--line);border-radius:16px;
+    color:var(--cream);padding:16px;font-family:inherit;font-size:1rem;line-height:1.9;
+    outline:none;transition:border-color .3s ease, box-shadow .3s ease;
+  }
+  textarea::placeholder{color:#9b7c86}
+  textarea:focus{border-color:rgba(255,92,122,.65);box-shadow:0 0 0 4px rgba(255,92,122,.1)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    margin-top:16px;border:0;cursor:pointer;color:#fff;font-weight:700;font-size:1rem;
+    padding:14px 30px;border-radius:999px;
+    background:linear-gradient(135deg,#ff5c7a,#a3163c);
+    box-shadow:0 16px 36px -14px rgba(255,60,100,.85);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn:active{transform:scale(.97)}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,140,165,.5);color:var(--rose2);box-shadow:none}
+  .btn.ghost:hover{background:rgba(255,92,122,.09)}
+  .thanks{
+    display:none;text-align:center;padding:26px 10px;
+  }
+  .thanks.show{display:block;animation:fadeUp .7s ease both}
+  .thanks .big{font-size:2.1rem;color:var(--rose);line-height:1}
+  .thanks p{font-family:'Amiri',serif;font-size:1.1rem;color:#f3dde2;margin:14px 0 0;line-height:2}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+  /* ---------- secret ---------- */
+  .secret-card{
+    border:1px dashed rgba(255,140,165,.38);border-radius:24px;
+    background:linear-gradient(180deg,rgba(38,14,24,.94),rgba(18,8,13,.96));
+    padding:clamp(26px,6vw,40px);text-align:center;
+    position:relative;overflow:hidden;
+  }
+  .secret-line{
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(1.2rem,5vw,1.55rem);
+    margin:0 0 18px;color:#fff;line-height:1.8;
+  }
+  .secret-msg{
+    display:none;font-family:'Amiri',serif;font-size:clamp(1.05rem,4.2vw,1.22rem);
+    line-height:2.1;color:#f8e6ea;margin:20px 0 0;
+  }
+  .secret-msg.show{display:block;animation:fadeUp .8s ease both}
+
+  footer{
+    text-align:center;color:var(--muted);font-size:.8rem;
+    padding:50px 20px 64px;line-height:2;
+  }
+  footer .hrt{color:var(--rose)}
+
+  /* ---------- letter chapters ---------- */
+  .letter{padding:clamp(20px,5vw,38px);background:linear-gradient(180deg,rgba(30,12,20,.9),rgba(16,7,12,.95))}
+  .chapter + .chapter{
+    margin-top:clamp(26px,6vw,40px);padding-top:clamp(26px,6vw,40px);
+    border-top:1px solid rgba(255,140,165,.16);
+  }
+  .ch-title{
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(1.16rem,5vw,1.5rem);line-height:1.9;
+    color:#fff;margin:0 0 20px;text-align:center;
+  }
+  .ch-title::after{
+    content:"";display:block;width:56px;height:2px;margin:14px auto 0;
+    background:linear-gradient(90deg,transparent,var(--rose),transparent);
+    border-radius:2px;
+  }
+  .letter p{
+    font-family:'Amiri',serif;font-size:clamp(1.04rem,4.3vw,1.2rem);
+    line-height:2.2;margin:0 0 1.1em;color:#f8e8ec;
+  }
+  .letter .chapter:first-child p:first-of-type::first-letter{color:var(--rose2)}
+  .letter .letter-end{
+    margin:28px 0 0 !important;text-align:center;
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(1.12rem,4.8vw,1.38rem) !important;color:var(--rose2);
+  }
+
+  /* ---------- chapter journey ---------- */
+  .letter .chapter{display:none}
+  .letter .chapter.is-on{
+    display:block;margin-top:0;padding-top:0;border-top:0;
+    animation:chIn .9s cubic-bezier(.2,.7,.2,1) both;
+  }
+  @keyframes chIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .ch-nav{
+    margin-top:clamp(24px,6vw,36px);padding-top:clamp(20px,5vw,28px);
+    border-top:1px solid rgba(255,140,165,.16);
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+  }
+  .ch-nav.done{display:none}
+  .after-journey{display:none}
+  body.journey-done .after-journey{display:block}
+
+  .ch-prog{
+    margin:0;font-family:'Tajawal',sans-serif;font-size:.84rem;
+    letter-spacing:.08em;color:var(--muted);
+  }
+  .ch-next{
+    font-family:'Tajawal',sans-serif;font-weight:700;font-size:1rem;
+    color:#fff;border:0;cursor:pointer;border-radius:999px;
+    padding:14px 34px;
+    background:linear-gradient(135deg,var(--rose2),var(--rose));
+    box-shadow:0 16px 38px -14px rgba(255,60,100,.9);
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .ch-next:hover{transform:translateY(-2px);box-shadow:0 20px 48px -12px rgba(255,60,100,.95)}
+  .ch-next:active{transform:scale(.97)}
+
+  /* ---------- closing quote ---------- */
+  .closing{padding-top:6px}
+  .quote-card{
+    position:relative;max-width:760px;margin:0 auto;text-align:center;
+    padding:clamp(30px,7vw,52px) clamp(20px,5vw,44px);
+    border-radius:28px;
+    background:radial-gradient(120% 100% at 50% 0%,rgba(255,92,122,.17),rgba(255,255,255,.02) 62%), #14090f;
+    border:1px solid rgba(255,140,165,.28);
+    box-shadow:0 34px 90px -40px rgba(255,60,100,.7), inset 0 1px 0 rgba(255,255,255,.06);
+  }
+  .q-mark{
+    display:block;font-family:'Amiri',serif;font-size:2.5rem;line-height:1;
+    color:var(--rose);opacity:.55;margin-bottom:6px;
+  }
+  .q-lead{
+    font-family:'Tajawal',sans-serif;font-weight:700;
+    font-size:clamp(1.22rem,5.4vw,1.85rem);line-height:1.95;margin:0 0 18px;
+    background:linear-gradient(120deg,#fff,var(--rose2) 55%,var(--rose));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .q-heart{-webkit-text-fill-color:initial;color:var(--rose)}
+  .q-body{
+    font-family:'Amiri',serif;font-size:clamp(1.04rem,4.2vw,1.22rem);
+    line-height:2.15;color:#f8e8ec;margin:0;
+  }
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (min-width:640px){
+    .grid{grid-template-columns:repeat(3,1fr);gap:16px}
+    .clock{grid-template-columns:repeat(6,1fr)}
+    section{padding:82px 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body class="locked">
+
+<div class="bg"></div>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<!-- شاشة البداية -->
+<div class="gate" id="gate">
+  <div class="gate-inner">
+    <div class="halo"></div>
+    <div class="heart-big">♥</div>
+    <h1 class="gate-title">إلى سارة</h1>
+    <p class="gate-text">من قلبي لقلبك، ومن غير أي مناسبة.. حبيت أعملك حاجة مختلفة، أحط فيها شوية من الكلام اللي جوايا، وأسيبلك مساحة ترجعي فيها لبداية حكايتنا.</p>
+    <button class="gate-btn" id="openBtn" type="button">افتحي هديتك ❣️</button>
+    <p class="gate-note">الحكاية لسه في أولها.. ❣️</p>
+  </div>
+</div>
+
+<main>
+  <!-- الاسم -->
+  <section class="hero">
+    <p class="eyebrow">هدية صغيرة</p>
+    <h1 class="name">لكِ وحدك</h1>
+    <div class="divider"><span></span>♥<span></span></div>
+    <p class="hero-line">مش هدية كبيرة، لكنها حاجة عملتها بكل حب، وحطيت فيها كلام كتير كان نفسي يوصلك.. يمكن الكلمات متقدرش تحكي كل حاجة، لكنها أقرب طريقة أعرف أعبّر بيها عن اللي جوايا.</p>
+    <p class="hero-note">لسه فيه كلام مستنيكي جوه...</p>
+    <div class="scroll-hint"><span>انزلي شوية</span><i></i></div>
+  </section>
+
+  <!-- المدة -->
+  <section class="reveal">
+    <div class="wrap">
+      <h2 class="sec-title">بقالنا</h2>
+      <p class="sec-sub">من يوم ما عرفتك والدنيا بقت أحلى.</p>
+      <div class="clock">
+        <div class="unit"><b id="u-years">0</b><span id="l-years">سنين</span></div>
+        <div class="unit"><b id="u-months">0</b><span id="l-months">شهور</span></div>
+        <div class="unit"><b id="u-days">0</b><span id="l-days">أيام</span></div>
+        <div class="unit"><b id="u-hours">0</b><span id="l-hours">ساعات</span></div>
+        <div class="unit"><b id="u-mins">0</b><span id="l-mins">دقايق</span></div>
+        <div class="unit"><b id="u-secs">0</b><span id="l-secs">ثواني</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الصور -->
+  <section class="reveal">
+    <div class="wrap">
+      <h2 class="sec-title">صور بتفكرني بيكي</h2>
+      <p class="sec-sub">دي مش صورنا. دي صور شبهك، وشبه اللي بحسه ناحيتك، وحاجات أول ما شفتها افتكرتك.</p>
+      <div class="grid" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- الرسالة -->
+  <section class="reveal">
+    <div class="wrap">
+      <h2 class="sec-title">رسالة من قلبي</h2>
+      <article class="paper letter">
+        <section class="chapter">
+          <h3 class="ch-title">البداية.. إجازة نصف السنة 2023 ❣️</h3>
+          <p>مش عارف أبدأ كلامي منين، ولا إزاي أقدر أوصف بداية حكاية مكنتش أعرف وقتها إنها هتاخد كل المساحة دي من قلبي وتفكيري، ولا كنت متخيل إن يوم عادي في إجازة نصف السنة سنة 2023 ممكن يبقى بعد كل الوقت ده تاريخ فاكره بالتفاصيل، وبداية لواحدة من أهم الحكايات اللي عشتها في حياتي.</p>
+          <p>إجازة نصف السنة 2023.. يمكن بالنسبالك كانت مجرد إجازة عادية، أيام بتعدي ووقت بنقضيه وخلاص، لكن بالنسبالي كانت بداية حاجة مختلفة تمامًا. بداية معرفة مكنتش أعرف إنها هتتحول مع الوقت لمشاعر بالشكل ده، ولا كنت متخيل إن الإنسان اللي هتعرف عليه في الفترة دي ممكن يبقى بعد سنين الشخص اللي أكتبله كل الكلام ده.</p>
+          <p>فاكر إننا في البداية مكناش نعرف إن اللي بينا ممكن يوصل لكل ده. مكنش فيه توقعات كبيرة، ولا وعود، ولا حد فينا كان عارف الأيام مخبية إيه. كانت مجرد بداية، كلام بيتفتح، ومعرفة بتكبر واحدة واحدة، ومع كل يوم كان فيه شيء جديد بيخليني أعرف عنك أكتر، وأكتشف فيكي تفاصيل تخليني أحب وجودك في حياتي أكتر من الأول.</p>
+          <p>ومع الوقت بقيتي مش مجرد شخص بتكلم معاه، ولا مجرد اسم بيظهر على شاشة الموبايل. بقيتي حد ليه مكان مختلف، حد وجوده بيعمل فرق في يومي، وحد ممكن رسالة صغيرة منه تغير مزاج يوم كامل. بقيت أفرح لما ألاقي منك رسالة، وأستنى الكلام معاكي حتى لو مفيش موضوع معين نتكلم فيه، وألاقي نفسي بحكي عن تفاصيل يومي لمجرد إني عايز أشاركك بيها.</p>
+          <p>الغريب إن الإنسان ساعات مش بيكون عارف إمتى بالظبط حد معين بدأ يبقى مهم عنده. مفيش لحظة محددة نقدر نقول إنها كانت بداية كل المشاعر دي، لكن فيه تفاصيل صغيرة بتتجمع من غير ما ناخد بالنا، لحد ما نكتشف إن الشخص ده بقى جزء من يومنا ومن تفكيرنا ومن حاجات كتير جوانا.</p>
+          <p>وده اللي حصل معايا معاكي.</p>
+          <p>بدأت الحكاية بكلام عادي، لكن مع الوقت الكلام بقى له طعم مختلف، والاهتمام بقى طبيعي، ووجودك بقى حاجة كنت بحبها من غير ما أحتاج أفكر في السبب. بقيت أهتم أعرف أخبارك، وأعرف يومك كان عامل إزاي، وإيه اللي فرحك وإيه اللي ضايقك، وأبقى موجود حتى لو مش عارف أغير حاجة، لمجرد إنك متحسيش إنك لوحدك.</p>
+          <p>ومش عارف إذا كنت وقتها قدرت أوصلك قد إيه وجودك كان بيفرق معايا، أو إذا كنت قدرت أعبّر عن كل اللي جوايا بالشكل الصح، لكن اللي متأكد منه إن مكانتك عندي كانت بتكبر يوم بعد يوم، وإنك بقيتي إنسانة مش شبه أي حد تاني في حياتي.</p>
+          <p>يمكن مكنتش بعرف أقول كل اللي جوايا، ويمكن في أوقات كتير كنت بسيب مشاعري تبان في تصرفاتي أكتر من كلامي، لكن كان فيه إحساس جوايا بيكبر، إحساس إني مش عايز معرفتنا تكون مجرد فترة وتعدي، ولا عايزك تكوني شخص عابر في حياتي. كنت بحب إنك موجودة، وبحب إن فيه بينا حكاية بتكبر، حتى لو مكنتش عارف وقتها الحكاية دي ممكن توصل لفين.</p>
+          <p>ومع مرور الأيام اكتشفت إن أجمل الحاجات مش لازم تبدأ بشكل استثنائي. ساعات بتبدأ من يوم عادي، ومن صدفة بسيطة، ومن شخص مكنتش تعرف إنك هتتعلق بيه بالشكل ده. وبعد فترة تكتشف إن اليوم اللي مكنتش مديله أي أهمية في بدايته، بقى يوم نفسك تفضل فاكره طول عمرك.</p>
+          <p>وعشان كده إجازة نصف السنة 2023 بالنسبالي مش مجرد تاريخ قديم، دي البداية اللي لما ببص ورايا دلوقتي بفهم قد إيه كانت مهمة. البداية اللي جمعتني بيكي، واللي خلتني أعرف إن فيه أشخاص ممكن يدخلوا حياتنا من غير ترتيب، لكن يسيبوا جوانا أثر صعب يتوصف أو يتنسي.</p>
+          <p>أنا مش بكتبلك الكلام ده علشان أقول إن كل حاجة من البداية كانت مثالية، أو إننا عمرنا ما غلطنا، بالعكس، إحنا بشر، وكل حكاية فيها لحظات حلوة ولحظات صعبة، وفيها حاجات كان ممكن تحصل بشكل أحسن. لكن وسط كل ده، فيه حقيقة مش هقدر أنكرها، وهي إن معرفتي بيكي كانت من الحاجات اللي ليها قيمة كبيرة عندي، وإن وجودك في جزء كبير من حياتي كان معناه أكتر بكتير من مجرد كلام بين اتنين.</p>
+          <p>يمكن لو رجع بيا الزمن لنفس الإجازة، وأنا لسه معرفكيش، مكنتش هعرف إن البنت اللي لسه هتعرف عليها دي هتبقى بعد سنين صاحبة كل المشاعر والكلام ده. مكنتش هعرف إن اسمها هيبقى مرتبط بذكريات كتير، وإن فيه رسالة طويلة زي دي هكتبها في يوم وأنا بحاول أوصفلها مكانتها عندي.</p>
+          <p>لكن يمكن دي حلاوة البدايات، إننا بندخلها من غير ما نعرف نهايتها، وبنعيش تفاصيلها من غير ما ندرك إنها في يوم من الأيام هتبقى ذكريات بنرجعلها ونبتسم.</p>
+          <p>ومن هنا بدأت حكايتنا يا سارة.. من إجازة نصف السنة 2023، من بداية بسيطة مكنتش تعرف إنها هتكبر بالشكل ده، ومن معرفة اتحولت مع الوقت لحب واهتمام وتفاصيل كتير عمرها ما كانت عادية بالنسبالي.</p>
+          <p>ولو فيه حاجة واحدة نفسي تفضلي عارفاها من أول فصل في الحكاية، فهي إنك مكنتيش مجرد شخص عدى في حياتي، إنتِ كنتِ بداية حكاية خدت من عمري سنين، ومن قلبي مكان كبير، ولسه لحد النهارده لما برجع لأولها بحس إن ليها جوايا نفس القيمة.</p>
+          <p>ودي كانت البداية.. بداية حكاية لسه فاكر أول يوم فيها، ولسه شايل جوايا كلام كتير عن كل اللي جه بعدها. ❣️</p>
+        </section>
+        <section class="chapter">
+          <h3 class="ch-title">أربع سنين من الحكاية ❣️</h3>
+          <p>أربع سنين تقريبًا.. لما ببص للرقم ده بحس إنه أكبر بكتير من مجرد مدة زمنية عدت. أربع سنين فيها أيام كتير، ومراحل مختلفة، ومشاعر اتغير شكلها وكبرت مع الوقت، وفي وسط كل ده كنتِ إنتِ موجودة في جزء كبير من الحكاية.</p>
+          <p>أربع سنين مش معناها إن كل يوم كان مليان كلام، ولا إن كل لحظة كانت مثالية، لكنها معناها إن فيه إنسانة عرفتُها في فترة من حياتي، ومع مرور الوقت بقت مرتبطة عندي بذكريات ومشاعر وتفاصيل صعب أتعامل معاها كأنها كانت مجرد وقت وعدى.</p>
+          <p>يمكن إحنا نفسنا من أول يوم مكناش متخيلين إن معرفتنا هتستمر كل المدة دي. ويمكن في بداياتنا مكنّاش عارفين إن كل كلمة وكل اهتمام وكل موقف صغير ممكن يبقى بعد كده جزء من حكاية كبيرة. لكن الأيام كانت بتعدي، وكل مرحلة كانت بتضيف حاجة جديدة للي بينا.</p>
+          <p>فيه فرق كبير بين إنك تعرف شخص، وإنك تعرفه لدرجة إن وجوده يبقى مألوف لقلبك. إنك تبقى عارف إن فيه حد ممكن ترجع تكلمه، تحكيله، تطمن عليه، وتشاركه حاجات يمكن مش بتشاركها مع أي حد تاني. ومع الوقت، التفاصيل البسيطة دي بتبقى جزء من يومك، ويمكن متعرفش قيمتها الحقيقية غير لما المسافة تدخل بينكم.</p>
+          <p>أنا مش فاكر الأربع سنين دول كأنهم مجموعة أيام وخلاص، أنا فاكرهم كمرحلة كاملة من حياتي. مرحلة كان فيها اسمك حاضر في تفكيري، وكان فيها اهتمامي بيكي حقيقي، وكان فيها حاجات كتير نفسي أشاركها معاكي، حتى لو مكنتش بعرف كل مرة أعبّر عن ده بالطريقة المناسبة.</p>
+          <p>يمكن أكتر حاجة بتخليني أقدّر الفترة دي إنها علمتني إن المشاعر مش دايمًا بتتقاس بعدد الرسائل أو ساعات الكلام. ساعات بتبان في إنك تفتكر شخص وسط يومك، أو تتمنى له الخير من قلبك، أو تفرح لما تعرف إنه بخير حتى لو مفيش حاجة تخصك في الموضوع.</p>
+          <p>وعلى مدار السنين دي، كان فيه حاجات كتير اتعلمتها عن نفسي وعن معنى إن حد يبقى مهم عندك. اتعلمت إن الاهتمام مش مجرد كلام حلو، وإن وجودك جنب شخص مش معناه إنك لازم يكون عندك حل لكل مشاكله، ساعات كل اللي يهم إنك تسمعه وتحاول تفهمه وتخليه يحس إنه مش لوحده.</p>
+          <p>واتعلمت كمان إن العلاقات مش بتفضل حلوة لوحدها لمجرد إن فيه حب. محتاجة تفاهم وصبر ووضوح، ومحتاجة إن كل واحد فينا يحاول يفهم التاني بدل ما يستنى منه يفهمه من غير كلام.</p>
+          <p>عارف إن مش كل اللي فات كان سهل، وإن فيه حاجات كان ممكن نتعامل معاها بشكل أفضل، لكن مش معنى إن فيه حاجات ماكملتش زي ما كنا نتمنى إن كل اللي كان حلو يفقد قيمته. بالعكس، أنا شايف إن كل مرحلة من الحكاية دي ليها مكانها، وإن حتى الحاجات اللي علمتنا كانت جزء من تجربتنا.</p>
+          <p>وأكتر حاجة مش عايزها إننا نبص لأربع سنين ونختصرهم في آخر فترة أو في لحظة بُعد. لأن الحكاية أكبر من كده، وأغلى من إنها تتحكم عليها لحظة واحدة. فيها بداية، وفيها مشاعر، وفيها معرفة اتبنت مع الوقت، وفيها إنسانة كانت مهمة بالنسبالي ولسه ليها مكانتها.</p>
+          <p>يمكن الأيام خدتنا في اتجاهات مختلفة في بعض الفترات، ويمكن مش كل مرة عرفنا نوصل لبعض بالشكل اللي كنا محتاجينه، لكن ده ميمحيش إن فيه أربع سنين من عمري كان ليكي فيهم مكان مختلف.</p>
+          <p>ولو سألتيني إيه أكتر حاجة خرجت بيها من السنين دي، هقولك إني عرفت إن فيه أشخاص وجودهم مش بيتقاس بمدة الكلام معاهم، وإن فيه مشاعر بتفضل ليها قيمة حتى بعد ما الظروف تتغير.</p>
+          <p>أنا مش عايز أجمّل الماضي ولا أقول إنه كان كامل، أنا بس عايز أكون منصف معاه. عايز أفتكر الحلو من غير ما أنكر الصعب، وأعترف إن فيه أخطاء من غير ما أقلل من قيمة اللي كان بينا.</p>
+          <p>أربع سنين يا سارة.. مش رقم صغير بالنسبالي، ومش حكاية أقدر أحطها في جملة أو جملتين. دي فترة من عمري، فيها عرفتك، وقربت منك، واتعلقت بيكي، وعرفت معاكي معنى إن شخص واحد ممكن يبقى ليه كل المكانة دي.</p>
+          <p>وأيًا كان اللي الأيام هتكتبه بعد كده، هيفضل عندي إن الأربع سنين دول كانوا جزء حقيقي من حياتي، وإنك كنتِ فيها أكتر من مجرد شخص عرفته. ❣️</p>
+        </section>
+        <section class="chapter">
+          <h3 class="ch-title">المسافة اللي خلتني أفهم 🖤</h3>
+          <p>فيه أوقات بنحتاج نبعد شوية، مش علشان مشاعرنا انتهت، ولا علشان الشخص اللي قدامنا بقى مش مهم، لكن علشان نقدر نسمع نفسنا وسط كل اللي بيحصل حوالينا.</p>
+          <p>وفترة البُعد اللي عدت بينا كانت من الفترات اللي خلتني أقف مع نفسي وأسألها أسئلة كتير. أسئلة مكنتش بدي لنفسي فرصة أسألها وإحنا بنتكلم بشكل طبيعي، وسط الاهتمام والاعتياد ووجودك في يومي.</p>
+          <p>كنت محتاج أفهم أنا حاسس بإيه بالظبط. هل أنا متمسك بوجودك علشان اتعودت عليكي؟ هل اللي جوايا مجرد حنين لفترة عدت؟ هل أنا مفتقد الكلام اللي كان بينا، ولا مفتقدك إنتِ بكل تفاصيلك وشخصيتك ووجودك؟</p>
+          <p>مكنتش عايز أهرب من الإجابة، ولا أقول لنفسي كلام يريحني وخلاص. كنت عايز أكون صريح مع نفسي، حتى لو الحقيقة اللي هوصلها مش هي اللي كنت متوقعها.</p>
+          <p>والغريب إن المسافة ساعات بتكشف حاجات القرب بيخليها مش واضحة. وإنتِ موجودة، ممكن تبقى مشغول بالكلام والتفاصيل اليومية، لكن لما الكلام يقل، بتبدأ تلاحظ إيه اللي لسه موجود جواك رغم غياب كل ده.</p>
+          <p>بدأت أفهم إن افتقادي ليكي مش مجرد افتقاد لرسالة أو لمحادثة. أنا كنت مفتقد إحساسي إن فيه حد معين أحب أشاركه يومي، وأطمن عليه، وأعرف أخباره، وأكون عارف إنه جزء من حياتي.</p>
+          <p>كنت بسأل نفسي إذا كان ممكن أكمل حياتي عادي من غير ما يكون فيه بينا كلام، وكانت الإجابة إن الحياة طبعًا بتكمل، وكل واحد عنده مسؤولياته وأيامه، لكن ده مش معناه إن كل شخص بنبعد عنه بيبقى عادي بالنسبالنا.</p>
+          <p>فيه فرق بين إنك تعرف تعيش من غير حد، وإنك تكون مش عايز تعيش بعيد عنه. وأنا اكتشفت إن وجودك مش حاجة أنا عاجز أكمل من غيرها، لكنه حاجة أنا بختارها وبتمناها في حياتي.</p>
+          <p>والفترة دي خلتني أراجع نفسي كمان، مش بس مشاعري ناحيتك. فكرت في طريقتي في التعامل، وفي الحاجات اللي كان ممكن أعملها بشكل أحسن، وفي المرات اللي يمكن كان المفروض أتكلم فيها بدل ما أسكت، أو أوضح فيها إحساسي بدل ما أسيب الأمور للتوقعات.</p>
+          <p>اكتشفت إن الحب لوحده مش كفاية لو مفيش طريقة صح نحافظ بيه على العلاقة. وإن ساعات الإنسان ممكن يكون بيحب بصدق، لكنه مش بيعرف يعبّر، أو يتصرف في الوقت المناسب، أو يفهم إن الطرف التاني محتاج منه حاجة مختلفة.</p>
+          <p>ومش بقول الكلام ده علشان أحمل نفسي كل حاجة، ولا علشان أحملك إنتِ أي حاجة. أنا بس بقيت مؤمن إن أي علاقة بين اتنين محتاجة كل واحد فيهم يبص لنفسه قبل ما يحكم على التاني.</p>
+          <p>يمكن أكتر حاجة اتعلمتها من المسافة دي إن الصمت مش دايمًا بيحل المشاكل، وإن ترك الأمور من غير توضيح ممكن يخلي كل واحد فينا يعيش في احتمالات وتفسيرات ملهاش نهاية.</p>
+          <p>كنت محتاج المسافة دي علشان أفهم نفسي، وعلشان لما أرجع أبص لمشاعري أعرف إذا كنت فعلًا عايز أكمل الحكاية ولا مجرد مش قادر أتقبل إنها وقفت.</p>
+          <p>والحقيقة إن كل ما الوقت كان بيعدي، كنت بكتشف إن المشاعر اللي كنت بحاول أفهمها لسه موجودة. مش بنفس شكل البدايات بالضرورة، لكن بشكل أعمق، فيه وعي أكتر بمعنى وجودك وبقيمة إنسانة زيك في حياتي.</p>
+          <p>المسافة خلتني أفهم إن مش كل بُعد معناه نهاية، وإن مش كل سكوت معناه إن القلب مبقاش مهتم. لكنها علمتني برضه إن المشاعر مهما كانت قوية لازم يبقى ليها مكان آمن تظهر فيه، وإن القرب الحقيقي محتاج رغبة من الطرفين.</p>
+          <p>وأنا مش عايز أرجع لمجرد إن وحشتيني، رغم إنك وحشتيني فعلًا. أنا عايز لو فيه فرصة إننا نقرب تاني، يكون فيه فهم أكتر من الأول، ووضوح أكتر، وقدرة إننا نتكلم عن اللي جوانا من غير خوف أو عناد.</p>
+          <p>يمكن المسافة أخدت مننا وقت، لكنها ادتني إجابة كنت محتاج أوصلها بنفسي.. إني لسه شايف إن وجودك في حياتي حاجة تستحق إني أحافظ عليها، لو كان ده اختيارنا إحنا الاتنين. ❣️</p>
+        </section>
+        <section class="chapter">
+          <h3 class="ch-title">الحقيقة اللي اكتشفتها ❣️</h3>
+          <p>والحقيقة اللي وصلت لها بعد كل التفكير ده إني لسه بحبك.</p>
+          <p>يمكن الجملة دي شكلها بسيط، ويمكن تتقال في ثواني، لكن الوصول ليها مكنش بالسهولة دي. أنا احتجت وقت علشان أفهم مشاعري، وأفرق بين الحنين والتعود والحب، وأعرف إذا كان اللي جوايا مجرد ارتباط بالماضي ولا إحساس حقيقي لسه عايش جوايا.</p>
+          <p>ولما فكرت فيكي، اكتشفت إن الموضوع مش متعلق بس بذكريات قديمة أو بأيام كانت حلوة. أنا لسه مهتم بيكي إنتِ، بالإنسانة اللي بقيتي عليها، وبأخبارك، وبحياتك، وبالحاجات اللي بتفرحك واللي بتتعبك.</p>
+          <p>لسه يهمني أعرف يومك كان عامل إزاي، وهل إنتِ مرتاحة ولا فيه حاجة مضايقاكي، وهل حققتي حاجة كنتِ بتتمنيها ولا لسه بتحاولي توصليلها. ولسه لما أعرف إنك بخير بحس براحة، حتى لو معرفتش أشرحلك قد إيه الخبر البسيط ده ممكن يفرق معايا.</p>
+          <p>اكتشفت إن الحب مش بس إنك تكون عايز شخص يكون جنبك، لكنه كمان إنك تتمنى له الخير حتى في الأيام اللي مش بتكون فيها جزء من يومه. إنك تحب تشوفه ناجح ومبسوط ومتصالح مع نفسه، وإن فرحته تكون مهمة عندك من غير ما تكون مستني منها مقابل.</p>
+          <p>أنا بحب فيكي حاجات كتير، ومش عايز أحصر مشاعري في وصف شكلك أو كلام رومانسي يتقال وخلاص. أنا بتكلم عن مكانتك عندي، وعن الطريقة اللي بقيتي بيها شخص ليه تأثير مختلف في حياتي، وعن إحساس إن فيه إنسانة نفسي أشاركها حاجات كتير من اللي جوايا.</p>
+          <p>وبحب كمان فكرة إننا نقدر نكون على طبيعتنا مع بعض، من غير ما نضطر نمثل إن كل حاجة تمام، أو نخبي اللي مضايقنا علشان نتجنب الكلام. نفسي يبقى فيه بينا مساحة نقدر نقول فيها الحقيقة، حتى لو مش سهلة، ونسمع بعض من غير ما كل واحد يكون مستعد يدافع عن نفسه قبل ما يفهم التاني.</p>
+          <p>عارف إننا مش مثاليين، وإن الحب مش معناه إن مفيش اختلافات أو إننا عمرنا ما هنزعل من بعض. بالعكس، ممكن نختلف ونتضايق ونفهم بعض غلط، لكن المهم بالنسبالي إننا نتعلم إزاي نعدي ده مع بعض، وإزاي منخليش كل اختلاف يتحول لمسافة أكبر.</p>
+          <p>يمكن في حاجات كتير كنت أتمنى أعملها بشكل أحسن، وكلام كان المفروض أقوله في وقته، ومواقف كان ممكن أتعامل معاها بهدوء أكتر. ومش هقول إني كنت دايمًا صح، لأني عارف إن محدش بيكون كده. لكن أنا عندي رغبة حقيقية إني أتعلم من اللي فات، وأكون شخص أحسن في أي علاقة أكون جزء منها.</p>
+          <p>أنا مش عايزك تفهمي من كلامي إني بحاول أقنعك بحاجة أو أضغط عليكي علشان تحسي بنفس اللي حاسه. مشاعري مسؤوليتي أنا، ومش من حقي أطلب منك تردي عليها لمجرد إني عبرت عنها.</p>
+          <p>أنا بس عايزك تعرفي الحقيقة زي ما هي، من غير مبالغة ومن غير تجميل: أنا لسه بحبك، ولسه وجودك فارق معايا، ولسه لما بفكر في الشخص اللي أتمنى أشاركه حياتي بلاقي نفسي بفكر فيكي.</p>
+          <p>والأهم إني مش بحب مجرد صورة قديمة ليكي في ذاكرتي. أنا عايز أعرفك من جديد، وأفهمك أكتر، وأعرف إيه اللي اتغير فيكي وفي حياتك، وإيه اللي بقيتي بتحلمي بيه، وإيه الحاجات اللي بتشغلك دلوقتي.</p>
+          <p>لأن الحب الحقيقي بالنسبالي مش إننا نفضل متعلقين بصورة قديمة من بعض، لكن إننا نقدر نشوف بعض زي ما إحنا دلوقتي، ونختار نكون قريبين بإرادتنا.</p>
+          <p>وفي النهاية، الحقيقة اللي المسافة وضحتها ليا هي إني مهما حاولت أفسر مشاعري، هتفضل أبسط وأصدق جملة أقدر أقولها: أنا لسه بحبك يا سارة، ومشاعري ناحيتك لسه حقيقية. ❣️</p>
+        </section>
+        <section class="chapter">
+          <h3 class="ch-title">الحلم اللي لسه جوايا 🏡</h3>
+          <p>يمكن ده أكتر جزء في الحكاية محتاج أتكلم فيه من قلبي، لأن الكلام هنا مش عن اللي فات بس، ولا عن الذكريات اللي بنرجعلها، لكن عن حاجة لسه جوايا وبفكر فيها كل ما أتخيل شكل حياتي في المستقبل.</p>
+          <p>أنا عمري ما كنت شايف إن وجودك في حياتي مجرد مرحلة حلوة وخلاص. مع الوقت، ومع زيادة مشاعري ناحيتك، بدأت أشوف إن فيه احتمال لحاجة أكبر من مجرد إننا نكون اتنين بيحبوا بعض. بدأت أتخيل إن الإنسان اللي بحبه ممكن يكون هو نفسه الإنسان اللي أكمل معاه عمري.</p>
+          <p>مش مجرد علاقة حلوة نعيش فيها لحظات جميلة، لكن حياة كاملة نشارك فيها كل حاجة. أيام عادية قبل الأيام المميزة، تفاصيل صغيرة قبل المناسبات الكبيرة، مسؤوليات وضغوط ونجاحات وتحديات، وكل الحاجات اللي بتكون جزء من حياة أي اتنين قرروا يبنوا مستقبلهم مع بعض.</p>
+          <p>نفسي في يوم يبقى بينا بيت، مش مهم يكون كبير قد ما يهمني يكون فيه راحة وطمأنينة. مكان نرجعله بعد يوم طويل، نلاقي فيه نفسنا على طبيعتنا، نقدر نتكلم ونضحك ونختلف ونتصالح، ونحس إننا مش محتاجين ندور على الأمان بعيد عن بعض.</p>
+          <p>نفسي أكون الشخص اللي تلاقيه جنبك في الأيام اللي الدنيا فيها مش سهلة، مش بالكلام بس، لكن بالفعل. الشخص اللي يشاركك مسؤولياتك، ويسمعك لما تكوني محتاجة تتكلمي، ويفرح بنجاحك كأنه نجاحه، ويقف جنبك لما تحسي إن الطريق طويل.</p>
+          <p>ونفسي كمان تكوني إنتِ الشخص اللي أقدر أرجعله وأنا مطمن، أحكيله عن يومي وعن اللي شاغل تفكيري، وأشاركك أحلامي حتى لو لسه في بدايتها، وأحس إن فيه حد مؤمن بيا وبيشجعني أكون أحسن.</p>
+          <p>أنا عارف إن بناء حياة مع شخص مش مجرد مشاعر جميلة، وإن الجواز مسؤولية كبيرة وقرار محتاج استعداد ونضج وقدرة على تحمل ظروف الحياة. وعشان كده لما بقول إن نفسي تكوني زوجتي وشريكة حياتي، أنا مش بتكلم عن حلم رومانسي وخلاص، أنا بتكلم عن رغبة في مستقبل محتاج شغل وتعب وتفاهم من الطرفين.</p>
+          <p>نفسي نكبر مع بعض، مش بس في العمر، لكن في طريقة تفكيرنا وتعاملنا مع الحياة. نتعلم من أخطائنا، ونساعد بعض نحقق اللي نفسنا فيه، ونبقى سبب في إن كل واحد فينا يبقى نسخة أحسن من نفسه.</p>
+          <p>نفسي يكون لينا أهداف بنسعى ليها، وقرارات بناخدها مع بعض، وحاجات صغيرة نعملها كل يوم تخلينا نحس إننا بنبني حاجة حقيقية. مش لازم كل يوم يكون فيه حدث كبير، ساعات السعادة بتكون في تفاصيل بسيطة جدًا، في وجود شخص بتحبه جنبك، وفي إحساس إنكم بتواجهوا الحياة كفريق واحد.</p>
+          <p>ومش معنى إني بحلم بكل ده إني متوقع إن الطريق هيكون سهل، أو إننا مش هنمر بأوقات صعبة. أنا عارف إن أي حياة مشتركة فيها اختلافات وتنازلات ومواقف محتاجة صبر. لكن اللي يهمني إننا نكون مستعدين نواجهها مع بعض، وإننا منسيبش أول صعوبة تقابلنا تخلينا ننسى إحنا اخترنا بعض ليه.</p>
+          <p>أنا مش مستعجل على حاجة، ومش عايز أسبق الأيام أو أطلب منها توصلنا لمرحلة قبل ما نكون مستعدين ليها. كل اللي عايزه إن لو لينا فرصة نبدأ من جديد، نبدأ بشكل صح، وندي نفسنا الوقت الكافي علشان نفهم بعض ونشوف إذا كان الطريق اللي في دماغي ده هو كمان الطريق اللي إنتِ عايزاه.</p>
+          <p>لأن الحلم مهما كان جميل، عمره ما يبقى كامل لو طرف واحد بس هو اللي بيحلمه.</p>
+          <p>أنا بتمنى تكوني شريكتي، لكن الأجمل عندي إننا نختار بعض وإحنا فاهمين معنى الاختيار ده، وإن كل واحد فينا يكون عايز يبذل مجهود علشان التاني، مش علشان يحافظ على علاقة وخلاص، لكن علشان يبني حياة يستحقها الاتنين.</p>
+          <p>يمكن المستقبل لسه مش واضح، ويمكن فيه حاجات كتير محدش فينا يعرفها، لكن فيه حلم جوايا لسه محتفظ بيه.. إني في يوم أبص جنب مني وألاقيكي إنتِ، مش بس الإنسانة اللي حبيتها، لكن زوجتي وشريكة حياتي والبيت اللي اخترت أرجعله كل يوم. ❣️</p>
+        </section>
+        <section class="chapter">
+          <h3 class="ch-title">ولسه الحكاية مكملة... ❣️</h3>
+          <p>وصلنا لآخر فصل في الكلام، لكن مش بالضرورة يكون آخر فصل في الحكاية.</p>
+          <p>يمكن وأنا بكتب كل ده كنت بحاول أرجع بالزمن لأول يوم اتعرفنا فيه، وأعدي على السنين اللي فاتت، وأقف عند فترة البُعد، وأحاول أوصف كل اللي فهمته واكتشفته جوايا. لكن الحقيقة إن مفيش كلام مهما كان طويل هيقدر يحكي كل حاجة، لأن فيه مشاعر أكبر من إنها تتحط في كلمات، وفيه تفاصيل قيمتها مش في وصفها، لكن في إنها حصلت وعشناها.</p>
+          <p>أنا مش عارف المستقبل مخبي لينا إيه، ولا عارف إذا كانت الأيام هتدينا فرصة نكمل الحكاية بالشكل اللي بتمناه ولا لأ. ومش هقدر أوعدك إن كل حاجة هتكون سهلة، أو إننا عمرنا ما هنختلف، لأن ده مش واقعي. لكن أقدر أقولك إن لو فيه فرصة حقيقية نكمل، فأنا نفسي المرة دي نتعامل مع الحكاية بوعي أكبر واهتمام أكتر.</p>
+          <p>نفسي نتعلم نتكلم بدل ما نسكت، ونوضح بدل ما نفترض، ونسأل بدل ما نحكم، ونسمع بعض حتى لو وجهات نظرنا مختلفة. نفسي لما حاجة تضايق واحد فينا، ميخافش يقولها، ولما يحصل اختلاف، منخليش العند أو الكبرياء يكون أقوى من رغبتنا في إننا نفهم بعض.</p>
+          <p>مش عايزنا نكرر نفس الحاجات اللي تعبتنا، ولا نفضل واقفين عند أخطاء الماضي. عايزنا نتعلم منها ونستفيد بيها، ونفهم إن أي بداية جديدة محتاجة مننا نكون مستعدين نعمل حاجات بشكل مختلف.</p>
+          <p>وأنا كمان عندي حاجات محتاج أشتغل عليها في نفسي، ومش شايف إن الحب معناه إن الطرف التاني هو اللي لازم يتغير علشاني. بالعكس، نفسي كل واحد فينا يقدر يكون نفسه، وفي نفس الوقت يعرف إزاي يراعي الشخص اللي اختار يكون معاه.</p>
+          <p>عايز علاقة فيها راحة مش خوف، ووضوح مش تخمين، واهتمام متبادل مش طرف واحد بيحاول طول الوقت. علاقة نقدر فيها نعبر عن احتياجنا لبعض من غير ما نحس إننا ضعاف، ونقدر نعتذر لما نغلط من غير ما نحس إن الاعتذار بيقلل مننا.</p>
+          <p>أنا مش بطلب منك تنسي أي حاجة حصلت، ولا تتجاهلي أي إحساس كان عندك في الفترة اللي فاتت. بالعكس، لو فيه حاجات محتاجة تتقال أو تتفهم، نفسي يكون عندنا استعداد نسمع بعض فيها. لأن البداية الجديدة بالنسبالي مش معناها نمسح الماضي، لكنها معناها نفهمه كويس ومانسمحش له يحدد كل اللي جاي.</p>
+          <p>ومبسوط إننا اتكلمنا تاني بعد الفترة دي، ومبسوط إن فيه فرصة إننا نعرف أخبار بعض ونقرب ولو بخطوات بسيطة. ومش عايز أستعجل أي حاجة أو أحط على الكلام بينا توقعات أكبر من وقته. كل اللي يهمني إننا نكون صريحين مع بعض، وإن أي خطوة تحصل تكون نابعة من رغبتنا إحنا الاتنين.</p>
+          <p>يا سارة، أنا كتبتلك الكلام ده علشان تعرفي إن الحكاية دي ليها قيمة كبيرة عندي، وإنك مش مجرد ذكرى حلوة بحاول أحتفظ بيها. أنا لسه شايف إن فيه حاجات ممكن تكون أجمل لو اتبنت صح، ولسه عندي أمل إننا نقدر نفهم بعض بشكل أحسن ونشوف إذا كان لسه فيه طريق ممكن نمشيه سوا.</p>
+          <p>ولو سألتيني أنا نفسي في إيه من كل الكلام ده، فالإجابة مش معقدة. نفسي نكون بخير، ونكون واضحين مع بعض، ونشوف مشاعرنا الحقيقية من غير خوف أو ضغط. ولو كان لينا نصيب نكمل، أتمنى نكمل وإحنا عارفين قيمة بعض أكتر من الأول.</p>
+          <p>مش عايزك تحسي إن الرسالة دي مطالبة منك برد معين، أو إنك لازم تقولي كلام لمجرد إنك قريتي كلامي. خدي منها اللي يوصلك إحساسي، وفكري براحتك، لأن مشاعرك وراحتك مهمين عندي زي ما مشاعري مهمة بالنسبالي.</p>
+          <p>أنا ممتن للبداية اللي جمعتني بيكي، وممتن لكل مرحلة عدت علينا، حتى الحاجات اللي علمتنا بالطريقة الصعبة. ومهما اختلف شكل الأيام، هيفضل عندي تقدير كبير للحكاية اللي بدأت في إجازة نصف السنة 2023.</p>
+          <p>أربع سنين من الحكاية، ولسه جوايا كلام كتير، ولسه فيه أحلام كنت بتمنى أشاركك بيها، ولسه عندي أمل إن الأيام الجاية تحمل لينا حاجة حلوة.</p>
+          <p>يمكن دي آخر صفحة في الرسالة، لكنها مش لازم تكون آخر صفحة في حكايتنا.</p>
+          <p>أنا مبسوط إن إجازة نصف السنة دي كانت البداية اللي جمعتني بيكي، وممتن لكل لحظة كنتِ فيها جزء من حياتي، ولسه عندي أمل إن أجمل فصول حكايتنا تكون لسه مكتوبة قدامنا.</p>
+          <p>من أول حكايتنا لحد النهارده، ولسه في قلبي ليكي كلام كتير...</p>
+          <p class="letter-end">لكِ وحدك يا سارة ❣️</p>
+        </section>
+        <div class="ch-nav" id="chNav">
+          <p class="ch-prog" id="chProg">١ / ٦</p>
+          <button class="ch-next" id="chNext" type="button">كملي ❣️</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- السر -->
+  <section class="reveal after-journey">
+    <div class="wrap">
+      <div class="secret-card" id="secretCard">
+        <p class="secret-line">لسه في حاجة مستنياكي ❣️</p>
+        <button class="btn ghost" id="revealBtn" type="button">افتحي</button>
+        <p class="secret-msg" id="secretMsg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- الاقتباس الأخير -->
+  <section class="closing reveal after-journey">
+    <div class="wrap">
+      <div class="quote-card">
+        <span class="q-mark">❝</span>
+        <p class="q-lead">لسه مختارك.. ولسه بتمنى نكمل الحكاية <span class="q-heart">❣️</span></p>
+        <p class="q-body">أنا مش عارف الأيام مخبيالنا إيه، ولا عارف حكايتنا هتوصل لفين، بس عارف إن لو ليا اختيار في الشخص اللي أتمنى أشاركه باقي عمري، فقلبي لسه بيختارك إنتِ. مش عشان اللي فات بس، لكن عشان كل اللي لسه نفسي نعيشه سوا.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- الرد -->
+  <section class="reveal after-journey">
+    <div class="wrap">
+      <h2 class="sec-title">والآن.. دورك يا سارة ❣️</h2>
+      <div class="reply-intro">
+        <p>حكيتلك اللي جوايا، ورجعت بيكي لأول حكايتنا، وقلتلك كلام يمكن مكنتش عرفت أقوله قبل كده.</p>
+        <p>ودلوقتي نفسي أسمع منك إنتِ كمان.. مش مستني رد معين، ولا كلام على قد كلامي.</p>
+        <p>اكتبي اللي حاسة بيه، واللي نفسك تقوليه.</p>
+        <p>المكان ده ليكي وحدك، فخدي راحتك واكتبي من قلبك.</p>
+      </div>
+      <div class="reply-card">
+        <div id="replyForm">
+          <p class="reply-label">كلامك يهمني..</p>
+          <textarea id="replyText" placeholder="اكتبي هنا كل اللي نفسك تقوليه..."></textarea>
+          <button class="btn" id="sendBtn" type="button">ابعتيلي كلامك ❣️</button>
+        </div>
+        <div class="thanks" id="thanks">
+          <div class="big">❣️</div>
+          <p id="thanksMsg">كلامك جاهز في الواتساب، دوسي إرسال وهيوصلني على طول ❣️</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    اتعمل بحب <span class="hrt">❣️</span> مخصوص ليكي
+  </footer>
+</main>
+
+<script>
+/* ============================================================
+   كل حاجة تتظبط من هنا
+   ============================================================ */
+const CONFIG = {
+  // اسمها
+  herName: "سارة",
+
+  // تاريخ أول يوم ليكم (سنة-شهر-يوم)
+  startDate: "2026-10-15",
+
+  // مناسبة جاية (اختياري) — مثال: "2027-02-14"
+  occasionDate: "",
+  occasionLabel: "",
+
+  // رقم الواتساب اللي الرد هيوصله (بكود الدولة بدون +)
+  replyPhone: "201149991917",   // رقمك (بكود الدولة بدون +) — الرد هيوصلك على طول
+
+  // الصور: حط روابط الصور هنا. سيبها فاضية وهيظهر مكان جاهز للصور
+  // مثال: [{src:"photos/1.jpg", caption:"أول مرة"}, ...]
+  photos: [
+    {src: "2-p1.jpg", caption: "شبه اللي في خيالي"},
+    {src: "3-p2.jpg", caption: "نفسي نبقى كده"},
+    {src: "4-p3.jpg", caption: "براءة بتفكرني بيكي"},
+    {src: "5-p4.jpg", caption: "حرفك"},
+    {src: "6-p5.jpg", caption: "اسمك"},
+    {src: "7-p6.jpg", caption: "لآخر العمر"}
+  ],
+
+  // صورة في أول الصفحة (سيبه فاضي لو مش عايزها)
+  heroImage: "",
+
+  // الرسالة المخبية
+  hiddenMessage: "إني بحبك... وإن أي يوم جاي معاكي هيكون أحلى من اللي قبله. ولسه في حاجات كتير نفسي أعملها معاكي، واحدة واحدة. ❣️"
+};
+
+/* ============================================================
+   بعد كده مفيش حاجة محتاجة تعديل
+   ============================================================ */
+const $ = (s) => document.querySelector(s);
+
+/* --- الاسم --- */
+const herNameEl = $("#herName");
+if (herNameEl) herNameEl.textContent = CONFIG.herName;
+document.title = "ل" + CONFIG.herName + " ❣️";
+
+if (CONFIG.heroImage){
+  const hero = document.querySelector(".hero");
+  hero.classList.add("has-photo");
+  hero.style.setProperty("--hero-img", "url('" + CONFIG.heroImage + "')");
+}
+
+/* --- القلوب الطايرة --- */
+(function hearts(){
+  const box = $("#hearts");
+  const n = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 16;
+  for (let i = 0; i < n; i++){
+    const s = document.createElement("span");
+    s.className = "h";
+    s.textContent = "♥";
+    const size = 8 + Math.random() * 16;
+    s.style.left = (Math.random() * 100) + "%";
+    s.style.fontSize = size + "px";
+    s.style.animationDuration = (14 + Math.random() * 14) + "s";
+    s.style.animationDelay = (-Math.random() * 26) + "s";
+    s.style.setProperty("--dx", (Math.random() * 120 - 60) + "px");
+    s.style.setProperty("--rot", (Math.random() * 60 - 30) + "deg");
+    s.style.opacity = 0;
+    box.appendChild(s);
+  }
+})();
+
+/* --- شاشة البداية --- */
+(function gate(){
+  const g = $("#gate");
+  const open = () => {
+    g.classList.add("open");
+    document.body.classList.remove("locked");
+    setTimeout(() => { g.style.display = "none"; }, 950);
+  };
+  $("#openBtn").addEventListener("click", open);
+  if (location.hash === "#open") open();
+})();
+
+/* --- المدة --- */
+(function span(){
+  const start = new Date(2023, 0, 1); // ١ يناير ٢٠٢٣ — تقريبي
+  const el = {y: $("#u-years"), mo: $("#u-months"), d: $("#u-days"), h: $("#u-hours"), mi: $("#u-mins"), s: $("#u-secs")};
+  const lb = {y: $("#l-years"), mo: $("#l-months"), d: $("#l-days"), h: $("#l-hours"), mi: $("#l-mins"), s: $("#l-secs")};
+  if (!el.y) return;
+  const words = {
+    y:  ["سنة", "سنتين", "سنين", "سنة"],
+    mo: ["شهر", "شهرين", "شهور", "شهر"],
+    d:  ["يوم", "يومين", "أيام", "يوم"],
+    h:  ["ساعة", "ساعتين", "ساعات", "ساعة"],
+    mi: ["دقيقة", "دقيقتين", "دقايق", "دقيقة"],
+    s:  ["ثانية", "ثانيتين", "ثواني", "ثانية"]
+  };
+  const pick = (n, w) => n === 1 ? w[0] : n === 2 ? w[1] : (n >= 3 && n <= 10) ? w[2] : w[3];
+  const num = (n) => n.toLocaleString("ar-EG");
+  function set(k, v){
+    el[k].textContent = num(v);
+    lb[k].textContent = pick(v, words[k]);
+  }
+  function tick(){
+    const now = new Date();
+    let years = now.getFullYear() - start.getFullYear();
+    let a1 = new Date(start.getFullYear() + years, 0, 1);
+    if (a1 > now){ years -= 1; a1 = new Date(start.getFullYear() + years, 0, 1); }
+    let months = (now.getFullYear() - a1.getFullYear()) * 12 + (now.getMonth() - a1.getMonth());
+    let a2 = new Date(a1.getFullYear(), a1.getMonth() + months, 1);
+    if (a2 > now){ months -= 1; a2 = new Date(a1.getFullYear(), a1.getMonth() + months, 1); }
+    let ms = now - a2;
+    const days = Math.floor(ms / 86400000); ms -= days * 86400000;
+    const hours = Math.floor(ms / 3600000); ms -= hours * 3600000;
+    const mins = Math.floor(ms / 60000); ms -= mins * 60000;
+    const secs = Math.floor(ms / 1000);
+    set("y", years); set("mo", months); set("d", days);
+    set("h", hours); set("mi", mins); set("s", secs);
+  }
+  tick();
+  setInterval(tick, 1000);
+  const since = $("#since");
+  if (since) since.textContent = "تقريباً من يناير ٢٠٢٣";
+})();
+
+/* --- الصور --- */
+(function gallery(){
+  const grid = $("#gallery");
+  const fallback = [
+    {caption: "شبهك"},
+    {caption: "ضحكتك"},
+    {caption: "حاجة بتفكرني بيكي"},
+    {caption: "اسمك"},
+    {caption: "نفسي فيها"},
+    {caption: "لآخر العمر"}
+  ];
+  const items = (CONFIG.photos && CONFIG.photos.length) ? CONFIG.photos : fallback;
+  items.forEach((p, i) => {
+    const t = document.createElement("div");
+    t.className = "tile";
+    if (p.src){
+      t.classList.add("has-photo");
+      t.style.backgroundImage = "url('" + p.src + "')";
+    }
+    const c = document.createElement("div");
+    c.className = "cap";
+    c.textContent = p.caption || "";
+    t.appendChild(c);
+    grid.appendChild(t);
+  });
+})();
+
+/* --- الرد --- */
+(function reply(){
+  const form = $("#replyForm");
+  const area = $("#replyText");
+  const thanks = $("#thanks");
+
+  function done(){
+    form.style.display = "none";
+    thanks.classList.add("show");
+  }
+
+  $("#sendBtn").addEventListener("click", () => {
+    const text = area.value.trim();
+    if (!text){
+      area.focus();
+      area.style.borderColor = "rgba(255,92,122,.9)";
+      setTimeout(() => { area.style.borderColor = ""; }, 1200);
+      return;
+    }
+    try { localStorage.setItem("gift-reply", text); } catch (e) {}
+    const url = CONFIG.replyPhone
+      ? "https://wa.me/" + CONFIG.replyPhone + "?text=" + encodeURIComponent(text)
+      : "https://wa.me/?text=" + encodeURIComponent(text);
+    window.open(url, "_blank");
+    done();
+  });
+})();
+
+/* --- السر --- */
+(function secret(){
+  const btn = $("#revealBtn");
+  const msg = $("#secretMsg");
+  btn.addEventListener("click", () => {
+    msg.textContent = CONFIG.hiddenMessage;
+    msg.classList.add("show");
+    btn.style.display = "none";
+    burst();
+  });
+
+  function burst(){
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const card = $("#secretCard");
+    const r = card.getBoundingClientRect();
+    for (let i = 0; i < 22; i++){
+      const h = document.createElement("span");
+      h.textContent = "♥";
+      h.style.cssText = "position:fixed;z-index:60;pointer-events:none;left:" +
+        (r.left + r.width / 2) + "px;top:" + (r.top + r.height / 2) + "px;font-size:" +
+        (10 + Math.random() * 16) + "px;color:#ff5c7a;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity 1.2s ease;opacity:1";
+      document.body.appendChild(h);
+      requestAnimationFrame(() => {
+        const ang = Math.random() * Math.PI * 2;
+        const dist = 70 + Math.random() * 150;
+        h.style.transform = "translate(" + Math.cos(ang) * dist + "px," + (Math.sin(ang) * dist - 40) + "px) scale(.4)";
+        h.style.opacity = "0";
+      });
+      setTimeout(() => h.remove(), 1400);
+    }
+  }
+})();
+
+/* --- ظهور تدريجي --- */
+(function journey(){
+  const chapters = Array.prototype.slice.call(document.querySelectorAll(".letter .chapter"));
+  if (!chapters.length) return;
+  const nav = $("#chNav");
+  const nextBtn = $("#chNext");
+  const prog = $("#chProg");
+  const AR = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  const toAr = (n) => String(n).split("").map((d) => AR[+d]).join("");
+  let idx = 0;
+
+  const show = (n) => {
+    idx = n;
+    chapters.forEach((c, k) => c.classList.toggle("is-on", k === n));
+    if (prog) prog.textContent = toAr(n + 1) + " / " + toAr(chapters.length);
+    const last = n >= chapters.length - 1;
+    if (nav) nav.classList.toggle("done", last);
+    document.body.classList.toggle("journey-done", last);
+    if (last) {
+      document.querySelectorAll(".after-journey").forEach((el) => el.classList.add("in"));
+      window.dispatchEvent(new Event("scroll"));
+    }
+  };
+
+  show(0);
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
+      if (idx >= chapters.length - 1) return;
+      show(idx + 1);
+      const el = chapters[idx];
+      const top = el.getBoundingClientRect().top + window.pageYOffset - 96;
+      window.scrollTo({ top: top, behavior: "smooth" });
+    });
+  }
+})();
+
+(function reveal(){
+  const items = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  const check = () => {
+    const vh = window.innerHeight;
+    items.forEach((el) => {
+      if (el.classList.contains("in")) return;
+      const r = el.getBoundingClientRect();
+      if (r.bottom <= 0 || r.top < vh - 60) el.classList.add("in");
+    });
+  };
+  check();
+  window.addEventListener("scroll", check, {passive:true});
+  window.addEventListener("resize", check);
+})();
+</script>
+</body>
+</html>

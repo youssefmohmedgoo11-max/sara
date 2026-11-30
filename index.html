@@ -177,6 +177,41 @@
     margin:0 0 14px;color:var(--muted);font-size:.95rem;line-height:1.95;
   }
   .gallery-intro p:last-child{margin-bottom:0}
+  .duo{display:grid;grid-template-columns:1fr;gap:22px;max-width:360px;margin:0 auto}
+  .photo-card{
+    margin:0;padding:13px 13px 16px;border-radius:24px;
+    background:linear-gradient(180deg,rgba(32,13,21,.95),rgba(16,7,12,.97));
+    border:1px solid rgba(255,140,165,.3);
+    box-shadow:0 30px 70px -40px rgba(255,60,100,.85), inset 0 1px 0 rgba(255,255,255,.05);
+  }
+  .ph-frame{border-radius:16px;overflow:hidden;background:#0f070b}
+  .ph-frame img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}
+  .photo-card figcaption{
+    margin-top:14px;text-align:center;color:#f2dde2;
+    font-size:.9rem;line-height:1.95;
+  }
+  .polaroid-wrap{max-width:280px;margin:36px auto 0;text-align:center}
+  .polaroid{
+    background:linear-gradient(180deg,#fbf3f5,#f0e2e6);
+    padding:13px 13px 44px;border-radius:6px;
+    box-shadow:0 26px 60px -28px rgba(255,60,100,.85), 0 2px 0 rgba(255,255,255,.5) inset;
+    transform:rotate(-2deg);
+  }
+  .polaroid .slot{
+    aspect-ratio:3/4;border-radius:3px;display:flex;align-items:center;justify-content:center;
+    font-size:1.7rem;color:#e3c2ca;
+    background:
+      repeating-linear-gradient(45deg, rgba(150,80,100,.07) 0 9px, rgba(150,80,100,.02) 9px 18px),
+      #f7eef0;
+    border:1px dashed rgba(150,80,100,.25);
+  }
+  .polaroid-wrap figcaption{
+    margin-top:18px;color:#f2dde2;font-size:.9rem;line-height:1.95;
+  }
+  @media(min-width:640px){
+    .duo{grid-template-columns:1fr 1fr;max-width:720px}
+    .polaroid-wrap{max-width:320px}
+  }
 
   /* ---------- counter ---------- */
   .clock{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -462,7 +497,21 @@
         <p>بس يمكن مش كل الذكريات محتاجة صورة علشان تفضل عايشة، فيه حاجات كتير حصلت بينا لسه فاكرها، وتفاصيل لسه محتفظ بيها جوايا.</p>
         <p>ومين عارف، يمكن لسه قدامنا صور كتير ناخدها، وذكريات أجمل نعيشها، وحاجات لسه مستنيين نوثقها سوا.❣️</p>
       </div>
-      <div class="grid" id="gallery"></div>
+      <div class="duo">
+        <figure class="photo-card">
+          <div class="ph-frame"><img src="1-sara.jpg" alt="" loading="lazy" decoding="async"></div>
+          <figcaption>من الصور اللي بحب أشوفها، واللي بتفكرني إن فيه تفاصيل صغيرة ممكن تفضل جميلة في عيوننا مهما عدى الوقت.</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <div class="ph-frame"><img src="2-him.jpg" alt="" loading="lazy" decoding="async"></div>
+          <figcaption>ودي صورة ليا.. يمكن مفيش صور كتير جمعتنا، بس كان نفسي يبقى لينا صور نحكي بيها عن سنين عشناها.</figcaption>
+        </figure>
+      </div>
+
+      <figure class="polaroid-wrap">
+        <div class="polaroid"><div class="slot">❣️</div></div>
+        <figcaption>يمكن لسه أجمل صورة لينا متاخدتش.. ❣️</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -773,6 +822,7 @@ if (CONFIG.heroImage){
 /* --- الصور --- */
 (function gallery(){
   const grid = $("#gallery");
+  if (!grid) return;
   const fallback = [
     {caption: "شبهك"},
     {caption: "ضحكتك"},
